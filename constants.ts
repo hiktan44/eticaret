@@ -1,10 +1,11 @@
 
 export const MODELS = {
-  BASIC_TEXT: 'gemini-3-flash-preview',
-  COMPLEX_TEXT: 'gemini-3-pro-preview',
-  FAST_TEXT: 'gemini-2.5-flash-lite-latest',
-  IMAGE_GEN: 'gemini-3-pro-image-preview',
-  IMAGE_EDIT: 'gemini-2.5-flash-image',
+  BASIC_TEXT: process.env.GEMINI_TEXT_MODEL || 'gemini-4-hydrogen',
+  COMPLEX_TEXT: process.env.GEMINI_COMPLEX_TEXT_MODEL || process.env.GEMINI_TEXT_MODEL || 'gemini-4-hydrogen',
+  FAST_TEXT: process.env.GEMINI_FAST_TEXT_MODEL || 'gemini-3.5-flash-lite',
+  IMAGE_GEN: process.env.GEMINI_IMAGE_MODEL || 'gemini-nano-banana-2.1',
+  IMAGE_PRO: process.env.GEMINI_PRO_IMAGE_MODEL || 'gemini-3-pro-image',
+  IMAGE_EDIT: process.env.GEMINI_IMAGE_EDIT_MODEL || process.env.GEMINI_IMAGE_MODEL || 'gemini-nano-banana-2.1',
   VIDEO_GEN: 'veo-3.1-fast-generate-preview'
 };
 

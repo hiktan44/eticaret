@@ -95,7 +95,7 @@ const App: React.FC = () => {
   };
 
   const doImageGen = async () => {
-    setLoading("Gemini 3 Pro Image ile görsel oluşturuluyor...");
+    setLoading("Nano Banana 2.1 ile görsel oluşturuluyor...");
     try {
       const url = await generateProfessionalImage(genPrompt, genAR, genSize);
       const newImg: ImageAsset = { id: `gen-${Date.now()}`, url, type: 'generated', prompt: genPrompt, aspectRatio: genAR, size: genSize };
@@ -142,7 +142,7 @@ const App: React.FC = () => {
       <div className="min-h-screen flex items-center justify-center home-gradient p-6">
         <div className="bg-white rounded-[3rem] p-12 text-center shadow-2xl max-w-lg space-y-6">
           <h1 className="text-4xl font-black text-slate-900">Profesyonel AI Erişimi</h1>
-          <p className="text-slate-500 font-medium italic">Bu stüdyo Veo video üretimi ve Gemini 3 Pro yeteneklerini kullanır.</p>
+          <p className="text-slate-500 font-medium italic">Bu stüdyo Veo video üretimi ve Gemini 4 Hydrogen yeteneklerini kullanır.</p>
           <button onClick={handleSelectKey} className="w-full bg-slate-900 text-white py-5 rounded-2xl font-black text-xl hover:bg-slate-800 transition-all shadow-xl">BAŞLAT</button>
         </div>
       </div>
@@ -398,7 +398,7 @@ const App: React.FC = () => {
                         <div className="w-12 h-12 bg-indigo-600 rounded-2xl flex items-center justify-center text-white">
                           <span className="material-symbols-outlined text-2xl">auto_fix</span>
                         </div>
-                        <h2 className="text-3xl font-black tracking-tight">AI Görsel Stüdyosu <br/><span className="text-indigo-500 text-sm font-black uppercase tracking-widest">Gemini 3 Pro Powered</span></h2>
+                        <h2 className="text-3xl font-black tracking-tight">AI Görsel Stüdyosu <br/><span className="text-indigo-500 text-sm font-black uppercase tracking-widest">Nano Banana 2.1 Powered</span></h2>
                       </div>
                       
                       <div className="grid grid-cols-1 sm:grid-cols-2 gap-8">
